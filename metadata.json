@@ -1,0 +1,6 @@
+{
+  "name": "DOM Tree Visualizer Extension",
+  "description": "A Chrome extension and interactive developer tool to visualize DOM trees on an infinite canvas with n8n-style nodes, highlight component boundaries, and inspect overridden CSS properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
